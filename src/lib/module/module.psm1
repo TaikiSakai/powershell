@@ -1,0 +1,1 @@
+. "$PSScriptRoot\sample-module.ps1"
